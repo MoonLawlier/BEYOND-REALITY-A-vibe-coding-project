@@ -1,9 +1,0 @@
-{
-  "name": "3d-vibe",
-  "version": "1.0.0",
-  "description": "Interactive 3D WebGL experience",
-  "private": true,
-  "dependencies": {
-    "three": "0.128.0"
-  }
-}
